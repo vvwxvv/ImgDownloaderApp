@@ -1,0 +1,36 @@
+{
+  "app": {
+    "title": "Image Downloader",
+    "logo": "static/cover.png",
+    "size": [540, 900],
+    "accent": "#d2edf2",
+    "accent_hover": "#d2edf2"
+  },
+  "params": [
+    {
+      "name": "input_file",
+      "type": "file",
+      "label": "Select CSV File",
+      "filter": "CSV files (*.csv);;All files (*.*)",
+      "required": true
+    },
+    {
+      "name": "url_col",
+      "type": "input",
+      "label": "URL Header",
+      "placeholder": "img_url",
+      "default": "img_url",
+      "required": true,
+      "tooltip": "Header name containing the image URL. You can also use a number (0-based) for headerless CSVs."
+    },
+    {
+      "name": "output_dir",
+      "type": "folder",
+      "label": "Select Download Folder",
+      "tooltip": "Optional — images will go into a subfolder named <CSV_filename>_download_imgs, and the 404 report will be placed directly here."
+    }
+  ],
+  "run": {
+    "label": "Start Downloading"
+  }
+}

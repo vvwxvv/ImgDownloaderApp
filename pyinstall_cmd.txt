@@ -1,0 +1,1 @@
+pyinstaller --onedir --name "ImgDownloader" --icon "static\favicon.ico" --add-data "static;static" --add-data "src/configs/img_downloader_ui_config.json;src/configs" --clean main.py
